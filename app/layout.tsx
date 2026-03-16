@@ -4,7 +4,7 @@ import { AppProvider } from "@/components/providers/app-provider";
 import "@/app/globals.css";
 
 export const metadata: Metadata = {
-  title: "Harbourline Toronto Reports Demo",
+  title: "Benny Showings Demo",
   description: "Toronto-focused neighbourhood intelligence and comparison tool for real estate professionals."
 };
 

@@ -72,11 +72,11 @@ export const defaultCategories: CategoryKey[] = [
 ];
 
 export const defaultBranding: RealtorBranding = {
-  agentName: "Sofia Bennett",
-  brokerageName: "Harbourline Realty",
-  email: "sofia@harbourline.ca",
+  agentName: "Benny Barish",
+  brokerageName: "Barish Realty",
+  email: "benny@gmail.com",
   phone: "(416) 555-0149",
   accentColor: "#0F8B8D",
-  logoText: "HB",
+  logoText: "BS",
   tagline: "Neighbourhood insight that helps clients decide with confidence."
 };
